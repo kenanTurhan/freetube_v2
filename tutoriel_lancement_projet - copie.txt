@@ -1,0 +1,61 @@
+
+# TUTORIEL DE LANCEMENT DU PROJET
+
+## 🛠️ Prérequis à faire une seule fois
+
+
+
+2. Lancer la base PostgreSQL :
+   docker-compose up -d
+
+## 🚀 Lancer le back-end
+
+1. Ouvrir un terminal
+2. Aller dans le dossier backend :
+   cd backend
+
+
+4. Démarrer le serveur :
+   pnpm run start:dev
+
+## 🌐 Lancer le front-end
+
+1. Ouvrir un second terminal
+2. Aller dans le dossier frontend :
+   cd frontend
+
+
+4. Démarrer le front :
+   pnpm run dev
+
+## 🧪 Vérifier
+
+- Front : http://localhost:5173
+- Back : http://localhost:3000 (ou autre port)
+- PostgreSQL : localhost:5433 (user: kenan, pass: kenan, db: PIK)
+
+## ✅ Résumé
+
+# Docker
+docker-compose up -d
+
+# Back-end
+cd backend
+pnpm install
+pnpm run start:dev
+
+# Front-end
+cd frontend
+pnpm install
+pnpm run dev
+
+
+
+Quand tu feras des modifications, tu n’auras plus qu’à faire :
+
+bash
+Copier
+Modifier
+git add .
+git commit -m "Ton message"
+git push

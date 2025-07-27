@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: postgres_db_freetube
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: freetube              # nom de la base de données
+      POSTGRES_USER: kenan          # nom de l'utilisateur
+      POSTGRES_PASSWORD: kenan  # mot de passe de l'utilisateur
+    ports:
+     - "5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
